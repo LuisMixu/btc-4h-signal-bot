@@ -1,11 +1,11 @@
 {
-  "side": null,
-  "entry": null,
-  "sl": null,
-  "tp1": null,
-  "tp2": null,
+  "side": "short",
+  "entry": 48757.6,
+  "sl": 56709.54056840913,
+  "tp1": 36829.6891473863,
+  "tp2": 24901.7782947726,
   "tp1_filled": false,
   "tp2_filled": false,
-  "bars_since_sl": 78,
-  "last_processed_ts": 1796385600000
+  "bars_since_sl": 80,
+  "last_processed_ts": 1796414400000
 }
